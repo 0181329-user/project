@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ой, страница потерялась!</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .error-page {
+            text-align: center;
+            padding: 50px;
+            background: linear-gradient(45deg, #ff6b6b, #ffa726, #66bb6a, #42a5f5);
+            background-size: 400% 400%;
+            animation: gradient 8s ease infinite;
+            color: white;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+        .error-page h1 {
+            font-size: 4em;
+            margin: 0;
+        }
+        .error-page p {
+            font-size: 1.5em;
+        }
+        .back-home {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 15px 30px;
+            background-color: white;
+            color: #333;
+            text-decoration: none;
+            border-radius: 30px;
+            font-weight: bold;
+            transition: transform 0.3s;
+        }
+        .back-home:hover {
+            transform: scale(1.1);
+        }
+    </style>
+</head>
+<body class="error-page">
+    <h1>404</h1>
+    <p>Кажется, эта фотография ещё не сделана!</p>
+    <a href="index.html" class="back-home">Вернуться на главную</a>
+</body>
+</html>
